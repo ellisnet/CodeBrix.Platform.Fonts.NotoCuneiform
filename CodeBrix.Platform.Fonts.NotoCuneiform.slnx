@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="AGENT-README.txt" />
+    <File Path="EXTRAS-README.txt" />
+    <File Path="global.json" />
+    <File Path="icon-codebrix-128.png" />
+    <File Path="LICENSE" />
+    <File Path="MAINTAINER-README.txt" />
+    <File Path="OFL.txt" />
+    <File Path="README-INDEX.txt" />
+    <File Path="README.md" />
+    <File Path="THIRD-PARTY-NOTICES.txt" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="tests/CodeBrix.Platform.Fonts.NotoCuneiform.Tests/CodeBrix.Platform.Fonts.NotoCuneiform.Tests.csproj" />
+  </Folder>
+  <Project Path="src/CodeBrix.Platform.Fonts.NotoCuneiform/CodeBrix.Platform.Fonts.NotoCuneiform.csproj" />
+</Solution>

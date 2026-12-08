@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+    <PackageReference Include="SilverAssertions.ApacheLicenseForever" Version="1.0.335.145" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CodeBrix.Platform.Fonts.NotoCuneiform\CodeBrix.Platform.Fonts.NotoCuneiform.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\src\CodeBrix.Platform.Fonts.NotoCuneiform\Fonts\*.ttf" CopyToOutputDirectory="PreserveNewest" Link="TestAssets\Fonts\%(FileName)%(Extension)" />
+    <None Include="..\..\src\CodeBrix.Platform.Fonts.NotoCuneiform\Fonts\*.ttf.manifest" CopyToOutputDirectory="PreserveNewest" Link="TestAssets\Fonts\%(FileName)%(Extension)" />
+    <None Include="..\..\src\CodeBrix.Platform.Fonts.NotoCuneiform\CodeBrix.Platform.Fonts.NotoCuneiform.uprimarker" CopyToOutputDirectory="PreserveNewest" Link="TestAssets\CodeBrix.Platform.Fonts.NotoCuneiform.uprimarker" />
+  </ItemGroup>
+
+</Project>

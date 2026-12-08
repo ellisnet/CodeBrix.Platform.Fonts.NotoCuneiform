@@ -1,0 +1,24 @@
+# Line endings: LF, everywhere, on every platform.
+#
+# The committed files are already LF. These rules only stop a checkout from
+# changing them (core.autocrlf=true on Windows would otherwise expand LF to
+# CRLF, which the tests and tooling do not expect).
+* text=auto eol=lf
+
+# Never touched: an image, a font or a package with newline translation
+# applied to it is silently corrupt, so these are declared rather than left
+# to git's heuristic.
+*.ttf   binary
+*.otf   binary
+*.png   binary
+*.nupkg binary
+*.dll   binary
+*.pdb   binary
+
+# The licence text is kept exactly as upstream ships it (CRLF line endings),
+# and LICENSE and OFL.txt must stay byte-identical to each other and to the
+# copy packed into the NuGet on every checkout. -text switches every
+# conversion off - stronger than the "* text=auto eol=lf" rule above, which
+# would otherwise normalise them. These lines must stay BELOW the "*" rule.
+LICENSE -text
+OFL.txt -text

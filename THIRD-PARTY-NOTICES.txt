@@ -1,0 +1,79 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+CodeBrix.Platform.Fonts.NotoCuneiform is a CodeBrix-family redistribution of
+the Noto Sans Cuneiform font, packaged as a .NET 10 NuGet library. Noto Sans
+Cuneiform is a cuneiform-script font covering the Unicode cuneiform blocks —
+Cuneiform, Cuneiform Numbers and Punctuation, and Early Dynastic Cuneiform —
+plus a small set of supporting Latin letters, digits and punctuation (no
+Greek or Cyrillic text glyphs). The package incorporates one piece of
+third-party material:
+
+  1. The Noto Sans Cuneiform font (SIL OFL 1.1) — the single bundled font
+     file.
+
+The CodeBrix-authored parts of this package — the `.csproj`, the
+`.ttf.manifest` JSON file, the `.uprimarker` marker, the documentation, and
+the packaging metadata — are original to the CodeBrix family and contain no
+third-party source code. They are released, together with the bundled font
+file, under the SIL Open Font License, Version 1.1, the same license as the
+font. The full license text is bundled with this repository at the
+repository root — as `LICENSE` and as the byte-identical `OFL.txt` — and
+`OFL.txt` is packaged inside the produced NuGet.
+
+================================================================================
+
+1. Noto Sans Cuneiform Font
+   ------------------------
+   Project URL:    https://github.com/notofonts/cuneiform
+   Copyright:      Copyright 2022 The Noto Project Authors
+                   (https://github.com/notofonts/cuneiform)
+   License:        SIL Open Font License, Version 1.1
+   Version:        2.001
+
+   Note on naming: the Noto Sans Cuneiform copyright statement declares NO
+   Reserved Font Name, so SIL OFL 1.1 condition 3 does not apply to this
+   family. The `.ttf` file is redistributed bit-for-bit unmodified; the
+   rename listed below changes the file name only, and the name tables
+   inside the font are untouched.
+
+   Files redistributed from this upstream project (binary `.ttf` files),
+   as downloaded from Google Fonts
+   (https://fonts.google.com/noto/specimen/Noto+Sans+Cuneiform):
+
+     - src/CodeBrix.Platform.Fonts.NotoCuneiform/Fonts/NotoCuneiform.ttf
+
+   Modifications made during redistribution:
+     - The upstream `NotoSansCuneiform-Regular.ttf` was renamed to
+       `NotoCuneiform.ttf`, matching the dash-free naming convention the
+       CodeBrix font packages use for fonts that must always be present
+       (the consumer-build prune in the sibling packages removes only
+       dash-bearing file names) and the package's own "NotoCuneiform"
+       name. No `.ttf` binary content was altered.
+     - Noto Sans Cuneiform publishes exactly one face upstream — Regular
+       weight, upright, Normal stretch, static (no variable font) — so this
+       package ships that one file and nothing was omitted.
+
+================================================================================
+
+License statement
+-----------------
+
+The combined work is published under the SPDX expression `OFL-1.1`. SIL OFL
+1.1 is a permissive font license that explicitly allows fonts to be bundled
+and redistributed alongside any other software (condition 2). The
+CodeBrix-authored wrapper and packaging metadata are released under the same
+SIL OFL 1.1 as the bundled font file.
+
+Jeremy Ellis and contributors license the CodeBrix.Platform.Fonts.NotoCuneiform
+project to you under the terms set forth in the LICENSE file (SIL OFL 1.1),
+located at the root of this repository; the same license text is carried in
+OFL.txt with the upstream copyright header.
+
+If you have any questions about any third-party code or assets referenced
+here, or if you believe that any third-party material has been included in
+CodeBrix.Platform.Fonts.NotoCuneiform in error, please open a new issue at:
+https://github.com/ellisnet/CodeBrix.Platform.Fonts.NotoCuneiform/issues
+
+================================================================================
+
+END OF THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
